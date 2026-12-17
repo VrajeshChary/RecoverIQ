@@ -1,0 +1,184 @@
+1
+00:00:00,000 --> 00:00:05,000
+A supplier has ninety thousand rupees
+outstanding on this invoice.
+
+2
+00:00:05,000 --> 00:00:11,000
+The original amount was one lakh twenty
+thousand. Thirty thousand has been paid.
+
+3
+00:00:11,000 --> 00:00:16,000
+The buyer asks, “Can you send the paperwork
+again?”
+
+4
+00:00:16,000 --> 00:00:22,000
+Which paperwork? Who should receive it? The
+last order might have the answer.
+
+5
+00:00:22,000 --> 00:00:30,000
+This is RecoverIQ. The company and invoices
+are synthetic. The Hindsight connection is live.
+
+6
+00:00:30,000 --> 00:00:36,000
+Start with one earlier interaction. Both sides
+see exactly the same invoice.
+
+7
+00:00:36,000 --> 00:00:42,000
+Without buyer history the agent asks which
+document is missing.
+
+8
+00:00:42,000 --> 00:00:49,000
+At this checkpoint even the enabled side lacks
+a verified preference.
+
+9
+00:00:49,000 --> 00:00:55,000
+Move to five interactions. These histories
+were indexed before recording.
+
+10
+00:00:55,000 --> 00:01:00,000
+Look for two specific documents in the new
+draft.
+
+11
+00:01:00,000 --> 00:01:05,000
+The purchase order and signed delivery note
+worked together before.
+
+12
+00:01:05,000 --> 00:01:10,000
+This is the source. It belongs to a previous
+order.
+
+13
+00:01:10,000 --> 00:01:15,000
+Nothing here says the new message has files
+attached.
+
+14
+00:01:15,000 --> 00:01:22,000
+Now change just the available history. A buyer
+correction has retired the sales route.
+
+15
+00:01:22,000 --> 00:01:26,000
+The invoice balance is still ninety thousand
+rupees.
+
+16
+00:01:26,000 --> 00:01:30,000
+Use one consolidated reference through
+accounts payable.
+
+17
+00:01:30,000 --> 00:01:36,000
+Recall found both routes. The local ledger
+excluded the superseded source.
+
+18
+00:01:36,000 --> 00:01:41,000
+Reflection can cite eligible sources. It
+cannot change the balance.
+
+19
+00:01:41,000 --> 00:01:48,000
+Here is the editable draft. Let’s give the
+next invoice a new requirement.
+
+20
+00:01:48,000 --> 00:01:53,000
+The buyer wants a goods receipt number in the
+subject.
+
+21
+00:01:53,000 --> 00:01:57,000
+Confirm that structured preference. The
+original note stays local.
+
+22
+00:01:57,000 --> 00:02:02,000
+Check the proposed record before
+saving.
+
+23
+00:02:02,000 --> 00:02:08,000
+The ledger commits the correction and a
+pending delivery together.
+
+24
+00:02:08,000 --> 00:02:14,000
+The server retains a compact fact and checks
+whether its source is searchable.
+
+25
+00:02:14,000 --> 00:02:20,000
+Indexing takes time. We can inspect the
+delivery or retry if necessary.
+
+26
+00:02:20,000 --> 00:02:26,000
+Return to the same buyer in a fresh
+session.
+
+27
+00:02:26,000 --> 00:02:33,000
+This invoice asks for supporting records in
+different words.
+
+28
+00:02:33,000 --> 00:02:39,000
+The receipt number is missing. The enabled
+side asks for it before drafting.
+
+29
+00:02:39,000 --> 00:02:44,000
+That new reference points back to the
+correction we just confirmed.
+
+30
+00:02:44,000 --> 00:02:50,000
+Switch buyers. The new subject requirement
+should stay behind.
+
+31
+00:02:50,000 --> 00:02:55,000
+This buyer gets a simple question about the
+documents they need.
+
+32
+00:02:55,000 --> 00:03:01,000
+What if an earlier payment reminder worked,
+but delivery is disputed today?
+
+33
+00:03:01,000 --> 00:03:07,000
+Both sides route to resolution. Neither
+produces a collection draft.
+
+34
+00:03:07,000 --> 00:03:14,000
+The operator can challenge the evidence,
+reject advice or record an outcome.
+
+35
+00:03:14,000 --> 00:03:19,000
+Across twelve synthetic probes, nine passed
+without memory.
+
+36
+00:03:19,000 --> 00:03:24,000
+All twelve passed with memory on the revised
+live run.
+
+37
+00:03:24,000 --> 00:03:30,000
+That measures decisions, not cash collected. A
+person still controls every message.

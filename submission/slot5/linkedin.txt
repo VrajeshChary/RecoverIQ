@@ -1,0 +1,9 @@
+A previous reminder worked.
+The next invoice still needed a dispute hold.
+
+Hindsight agent memory surfaced the earlier outcome. RecoverIQ kept the balance tied to confirmed entries and blocked the collection draft. A useful negative control can look like two identical screens.
+
+Project https://github.com/VrajeshChary/RecoverIQ
+For the Code.in engineering community.
+
+#Hindsight #AgentMemory #AIAgents

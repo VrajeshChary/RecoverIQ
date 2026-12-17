@@ -1,0 +1,9 @@
+A buyer draft named two documents.
+One click showed which earlier order justified the suggestion.
+
+RecoverIQ turns Hindsight agent memory into links to dated events. The current invoice still shows its own missing proof, and copying a draft never records a sent reminder.
+
+Project https://github.com/VrajeshChary/RecoverIQ
+For the Code.in engineering community.
+
+#Hindsight #AgentMemory #AIAgents

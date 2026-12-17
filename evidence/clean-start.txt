@@ -1,0 +1,124 @@
+added 110 packages, and audited 111 packages in 3s
+
+31 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+> recoveriq@1.0.0 migrate
+> npm start -- migrate
+
+
+> recoveriq@1.0.0 start
+> node --env-file-if-exists=.env src/server.ts migrate
+
+.env not found. Continuing without it.
+
+> recoveriq@1.0.0 seed
+> npm start -- seed
+
+
+> recoveriq@1.0.0 start
+> node --env-file-if-exists=.env src/server.ts seed
+
+.env not found. Continuing without it.
+1 [ 'confirmed', 'confirmed' ]
+5 [ 'confirmed', 'confirmed', 'confirmed' ]
+20 [
+  'confirmed',
+  'confirmed',
+  'confirmed',
+  'confirmed',
+  'confirmed',
+  'confirmed'
+]
+
+> recoveriq@1.0.0 lint
+> eslint src
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> recoveriq@1.0.0 test
+> node --test src/test.ts
+
+✔ IST midnight and due date (38.3989ms)
+✔ amount and grouping (19.8135ms)
+✔ missing terms (18.5384ms)
+✔ negative and fractional ledger values (26.3854ms)
+✔ duplicate retry and stale edit (18.878ms)
+✔ superseded and conflicting corrections (20.3142ms)
+✔ foreign, unsupported and future evidence (18.6539ms)
+✔ no foreign replacement or event target (18.4758ms)
+✔ isolation by buyer and workspace (33.1157ms)
+✔ Dispute suppresses draft (18.4349ms)
+✔ Snooze suppresses draft (18.5037ms)
+✔ Promise suppresses draft (17.3762ms)
+✔ Reminder sent suppresses draft (17.4864ms)
+✔ Settlement suppresses draft (17.9097ms)
+✔ Payment suppresses draft (18.1268ms)
+✔ unexpired promise survives a conflicting entry until corrected (23.8932ms)
+✔ two different future promises require review, duplicate dates do not (25.7561ms)
+✔ overlapping snoozes preserve the longer hold (20.2976ms)
+✔ expired promise and proof (19.3851ms)
+✔ disabled has no history (16.8641ms)
+✔ untrusted note cannot choose tools or leak (17.6529ms)
+✔ schema rejects extra directives (15.8679ms)
+✔ reflection fails closed after one repair (18.5864ms)
+✔ timeout fallback (16.2755ms)
+✔ pending write, 429 and retry after restart (78.6451ms)
+✔ searchability verified separately (22.249ms)
+✔ atomic import and unique references (21.1699ms)
+✔ live adapter rejects malformed SDK payload (0.4537ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 997.9843
+
+> recoveriq@1.0.0 build
+> tsc && esbuild src/ui.tsx --bundle --minify --outfile=public/app.js
+
+
+  public\app.js   675.9kb
+  public\app.css    3.7kb
+
+Done in 1742ms
+
+> recoveriq@1.0.0 evaluate
+> node src/eval.ts
+
+off {
+  passed: 9,
+  total: 12,
+  meanMs: 0.25,
+  providerFailures: 0,
+  prohibited: 0,
+  isolation: 0
+}
+on {
+  passed: 12,
+  total: 12,
+  meanMs: 1,
+  providerFailures: 0,
+  prohibited: 0,
+  isolation: 0
+}
+
+> recoveriq@1.0.0 check
+> node check.mjs
+
+Slot 1 1284 prose words, 412 post characters
+Slot 2 1259 prose words, 403 post characters
+Slot 3 1283 prose words, 400 post characters
+Slot 4 1288 prose words, 396 post characters
+Slot 5 1268 prose words, 402 post characters
+Structural checks PASS. PENDING 10 URL insertions
+
+> recoveriq@1.0.0 smoke
+> node smoke.mjs
+
+PASS • browser journey, mobile, print, delayed API and forbidden bank

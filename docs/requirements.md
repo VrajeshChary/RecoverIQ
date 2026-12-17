@@ -1,0 +1,9 @@
+# Organizer checks · 17 December 2026
+
+Read the [problem statement](https://docs.google.com/document/d/1A4ezag02em823ZzYF34DiUVHUNLWI5ztm70QvWidWoQ/edit?usp=sharing) modified December 15 at 15:36 UTC and [content guide](https://docs.google.com/document/d/1Spy4cclvZtWFI_ynXLcSDGBSVqb_Zjp2M1ffXqWeOXU/edit?usp=sharing) modified September 28 at 05:28 UTC via Google Docs. No deadline inferred. The invoice concept suits a short synthetic buyer history.
+
+* All five participants must use [Band desktop](https://www.band.ai) and individually complete [profile review](https://forms.gle/oPr1ga2WYzjrmZzf9). The profile form returned HTTP 401 when signed out. Keep evidence private.
+* [Final submission](https://forms.gle/7eSw5Dz2oT2MhymX7) displayed ten required fields via signed-out GET. No data entered. Singular link fields remain ambiguous. Ask organizers about multiple member links before the one final submission.
+* Follow the detailed guide's single public team YouTube video, with work from everyone under the broader requirement. Recheck any newer instructions. Use 1,200–1,500 English words to meet both article ranges. Combine the article and Hindsight repository in the first comment. The brief adds Code.in tagging. Verify the intended account before posting.
+* [Hindsight](https://hindsight.vectorize.io/), its [repository](https://github.com/vectorize-io/hindsight) and the [memory explainer](https://vectorize.io/what-is-agent-memory) resolved publicly, including redirects. [Cloud](https://ui.hindsight.vectorize.io) returned a login shell. API tested separately. MEMHACK1218 and advertised credit are unverified. No billing changes.
+* Public Reddit rule pages for r/llmdevs, r/SideProject, r/AIagents and r/aimemory returned a shell. JSON returned 403. No destination approved. Recheck link eligibility, disclosure, frequency and original work requirements individually. Skip a community if rules prohibit the post.

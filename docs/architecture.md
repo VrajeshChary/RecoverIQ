@@ -1,0 +1,9 @@
+# Boundaries
+
+React in src/ui.tsx posts strict JSON to the loopback Node server in src/server.ts. Host, origin, operation, checkpoint, version and invoice membership are checked. The browser cannot provide bank names, actor IDs or arbitrary tool calls. Draft approval stores a local decision against a recommendation ID, version and ledger revision. It cannot send anything.
+
+Store.change obtains BEGIN IMMEDIATE, updates one SQLite JSON aggregate, then commits or rolls back. Each checkpoint contains an opaque workspace and operator, invoice-bound buyer identities linked by bid, versioned invoices, logically append-only events and delivery records. References are case insensitive in a checkpoint. Matching buyer labels share identity in this demo. Use distinct synthetic labels. Reviews are stored separately with snapshot, time, both modes, evidence, rules version and decision. An explicit reset rotates the aggregate. Prior review records remain inaccessible to the new workspace.
+
+Dates are fixed to 17 December 2026 in Kolkata. Fixture and manual occurrences use noon business time, recorded timestamps use actual UTC. Invoices use integer hundredths for INR, EUR or USD. No cross-currency totals. Correct a bad entry by withdrawing it, then record the replacement. Overpayments require reconciliation. Dates, proof, disputes, reminders and amounts are local. A promise on a different invoice cannot change this invoice's status.
+
+A single writer process runs bounded retries, with manual retry available after exhaustion. The application is a local synthetic prototype. It lacks multi-user authorization, independent identity resolution, tamper-proof auditing and distributed leases. A production version needs authenticated tenants, stronger access controls, retention policy and tested migrations before handling real data.

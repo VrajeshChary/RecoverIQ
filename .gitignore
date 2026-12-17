@@ -1,0 +1,9 @@
+node_modules/
+private/
+.env*
+!.env.example
+*.sqlite*
+public/app.*
+dist/
+*.log
+.local/

@@ -1,0 +1,25 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "duration": "210.000000"
+    },
+    {
+      "codec_name": "aac",
+      "duration": "210.000000"
+    },
+    {
+      "codec_name": "mov_text",
+      "duration": "210.000000"
+    }
+  ],
+  "captionMatch": true,
+  "cuesAboveMinus38dB": 37,
+  "minimumCueRmsDbfs": -19.84,
+  "voice": "Local synthetic English rehearsal only",
+  "peakDbfs": -1.38
+}

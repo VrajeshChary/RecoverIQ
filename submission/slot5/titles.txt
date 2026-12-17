@@ -1,0 +1,20 @@
+Keeping Invoice Arithmetic Independent of Hindsight Recall
+Why Hindsight Cannot Change a Payment Balance
+Testing Dispute Holds Against Hindsight Recommendations
+Giving Hindsight a Narrow Role in Receivables
+How RecoverIQ Keeps Hindsight Outside Payment Calculations
+Applying Payment Rules Before Hindsight Suggestions
+Using Hindsight Without Overriding a Buyer Promise
+What Hindsight Should Remember About Partial Payments
+Stopping Collection Drafts Despite Positive Hindsight History
+How Ledger Entries Constrain Hindsight Follow Ups
+Separating Buyer Preferences From Payments With Hindsight
+Why Hindsight Successes Cannot Settle Another Invoice
+Checking Calendar Boundaries Around Hindsight Advice
+Preserving Dispute Holds Across Hindsight Searches
+When a Hindsight Suggestion Should Stay Silent
+Testing Settlement Rules With Hindsight Enabled
+Keeping Hindsight Advice Grounded in Confirmed Receipts
+Why RecoverIQ Rechecks Balances After Hindsight Reflection
+How Hindsight Helps Without Controlling the Ledger
+One Invoice Balance Across Three Hindsight Checkpoints

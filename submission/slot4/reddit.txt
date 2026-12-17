@@ -1,0 +1,5 @@
+Link post
+Using ordinary browser anchors to inspect the evidence behind Hindsight suggestions
+Project reference for disclosure https://github.com/VrajeshChary/RecoverIQ
+Link destination
+[[ARTICLE_URL]]

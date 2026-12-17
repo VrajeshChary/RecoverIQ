@@ -1,0 +1,9 @@
+Two routes came back from one search.
+Only one belonged in the invoice draft.
+
+Hindsight agent memory surfaced a sales instruction and the correction that replaced it. RecoverIQ checks the source against an append-only ledger, so an operator can inspect the old route without reusing it.
+
+Project https://github.com/VrajeshChary/RecoverIQ
+For the Code.in engineering community.
+
+#Hindsight #AgentMemory #AIAgents

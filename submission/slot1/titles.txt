@@ -1,0 +1,20 @@
+How RecoverIQ Retires Obsolete Routes Recalled by Hindsight
+Keeping Superseded Instructions Visible With Hindsight
+When Hindsight Recalls Two Valid Historical Routes
+Filtering Hindsight Results After a Buyer Correction
+Why RecoverIQ Checks Hindsight Sources Against SQLite
+Teaching Invoice Routing With Hindsight Corrections
+What Happens When Hindsight Retrieves Yesterday’s Contact
+Tracing a Replaced Sales Route Through Hindsight
+Using Hindsight Without Reviving Old Preferences
+How Hindsight Supports Auditable Routing Changes
+One Buyer Correction Across Two Hindsight Searches
+Retiring a Contact Without Deleting Hindsight History
+Separating Historical Truth From Current Hindsight Advice
+How RecoverIQ Validates Hindsight Document References
+Why Hindsight Recall Needs a Supersession Check
+Following an Obsolete Route Back Through Hindsight
+When Two Hindsight Memories Describe Different Policies
+Using Hindsight to Explain a Changed Recipient
+Which Hindsight Source Changed the Invoice Draft
+Reviewing Conflicting Buyer Instructions With Hindsight

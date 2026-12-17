@@ -1,0 +1,20 @@
+Testing Hindsight With Twelve Paired Invoice Decisions
+A Controlled Baseline for Hindsight Recall
+How Three Hindsight Probes Changed Invoice Wording
+Scoring Hindsight Evidence Beyond Action Labels
+Preventing Future Leakage in Hindsight Evaluations
+Evaluating Hindsight With Identical Invoice Inputs
+What Two Reflection Failures Taught a Hindsight Test
+Separating Hindsight Retrieval From Draft Quality
+Measuring Hindsight With a Renamed Buyer
+Building a Memory Disabled Baseline for Hindsight
+How RecoverIQ Scores Hindsight Citations
+Choosing Negative Controls for Hindsight Experiments
+Making a Hindsight Comparison Reproducible
+Testing Hindsight Without Rewarding Longer Drafts
+Comparing Three Independent Hindsight Checkpoints
+Why Every Hindsight Probe Needs an Expected Source
+Reading Failure Counts in Hindsight Evaluations
+Holding Invoice Facts Constant Across Hindsight Runs
+Testing Hindsight Against Irrelevant Payment Promises
+How Much Did Hindsight Change These Decisions?
